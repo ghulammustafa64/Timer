@@ -1,0 +1,84 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    background-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.916);
+
+}
+
+.mini1{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+    
+    
+
+}
+.main{
+        display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+}
+#start{
+    width: 100px;
+    height: 35px;
+    border-style: none;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 25px;
+    font-size: 1rem;
+    background-color: rgb(4, 153, 24);
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#start:hover{
+    background-color: rgb(14, 114, 11);
+}
+#stop{
+ width: 100px;
+    height: 35px;
+    border-style: none;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 25px;
+    font-size: 1rem;
+    background-color: rgb(255, 0, 0);
+    color: white;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#stop:hover{
+    background-color: rgb(200, 19, 19);
+}
+#reset{
+   width: 100px;
+    height: 35px;
+    border-style: none;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 25px;
+    font-size: 1rem;
+    background-color: rgb(224, 124, 16);
+    color: white;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#reset:hover{
+    background-color: rgb(149, 99, 18);
+}
+.main{
+      height: 450px;
+    width: 450px;
+    border-radius: 250px;
+    border: 7px solid grey;
+    background-color: silver;
+}
+.buttons{
+    padding-bottom: 60px;
+}
